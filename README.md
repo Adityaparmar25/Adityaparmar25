@@ -11,10 +11,10 @@
 
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer GIF" />
 
-🎓 Pursuing a BS in Data Science and Applications from IIT Madras  
-💻 Full Stack Web Developer skilled in HTML, CSS, JavaScript, Python, React, Node.js, and Tailwind CSS  
-🛠️ Experienced with tools like Git, GitHub, and Google Suite  
-✨ Passionate about building scalable web applications, solving problems, and learning new technologies
+- 🎓 Pursuing BS in Data Science and Applications from IIT Madras  
+- 💻 Full Stack Web Developer skilled in HTML, CSS, JavaScript, Python, React, Node.js, and Tailwind CSS  
+- 🛠️ Experienced with tools like Git, GitHub, and Google Suite  
+- ✨ Passionate about building scalable web applications, solving problems, and learning new technologies
 
 
 ---
